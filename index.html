@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--timestamp=1794628501-->
+<!--timestamp=1797871132-->
 
 <head>
   <meta charset="UTF-8">
@@ -23,14 +23,14 @@
   <meta property="og:url" content="https://is.redis.released.info" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Is Redis 8.12 Released?" />
-  <meta property="og:description" content="There is no information about Redis 8.12 release! Still waiting! #released.info" />
+  <meta property="og:description" content="Redis 8.12 has been released! #released.info" />
   <meta property="og:image" content="https://released.info/assets/img/technologies/redis/redis-logo.png" />
 
   <!-- twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="ReleasedInfo" />
   <meta name="twitter:title" content="Is Redis 8.12 Released?" />
-  <meta name="twitter:description" content="There is no information about Redis 8.12 release! Still waiting! #released.info" />
+  <meta name="twitter:description" content="Redis 8.12 has been released! #released.info" />
   <meta name="twitter:image" content="https://released.info/assets/img/technologies/redis/redis-logo.png" />
 
   <meta name="url" content="https://is.redis.released.info" />
@@ -47,7 +47,7 @@
 
 <body>
 
-  <input id="released-days" type="hidden" value="-1" />
+  <input id="released-days" type="hidden" value="0" />
 
   <main role="main">
     <a href="https://released.info/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
@@ -85,15 +85,15 @@
 
             <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
 
-            
+            <span>
+              <div class="white-box" id="time-out">
+                It's Out!
+              </div>
+            </span>
             
             <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
             
-            <span>
-              <div class="white-box" id="no-information">
-                No information
-              </div>
-            </span>
+            
 
             <!-- END -->
 
@@ -102,12 +102,12 @@
         <div class="row">
           <div class="col-lg-8">
             <h3 id="highlightTextDescription1">
-              Redis 8.10 has been released on <span class="btn-primary">29th July 2026</span>
+              Redis 8.12 has been released on <span class="btn-primary">22nd November 2026</span>
             </h3>
           </div>
           <div class="col-lg-8">
             <h4 id="highlightTextDescription2">
-              There is no announced release date for Redis 8.12, the latest version is Redis 8.10.2
+              There is no information about the next release yet
             </h4>
           </div>
         </div>
@@ -123,26 +123,26 @@
     <section class="features-section">
       <div class="container-lg">
         <h2>
-          Meet Redis 8.10
+          Meet Redis 8.12
         </h2>
         <div class="row mb-5">
           <div class="col-md-5">
 
             <ul>
               <li>
-                Compact hashes and the HIMPORT command
+                Adds compressed Roaring bitmaps.
               </li>
             </ul>
 
             <ul>
               <li>
-                BACKUP command based on multi-part AOF
+                New BITRANGEINTARRAY command.
               </li>
             </ul>
 
             <ul>
               <li>
-                LMOVEM, BLMOVEM, SUNIONCARD and SDIFFCARD
+                Per-member set expiration with SEXPIRE and related commands.
               </li>
             </ul>
 
@@ -150,23 +150,23 @@
           <div class="col-md-5">
             <ul>
               <li>
-                MAXCOUNT and MAXSIZE for XREAD and XREADGROUP
+                Eviction protection via BLESS.
               </li>
             </ul>
             <ul>
               <li>
-                TS.NRANGE, TS.NREVRANGE and blocking TS.READ
+                SQ8 compression for HNSW vector fields.
               </li>
             </ul>
             <ul>
               <li>
-                Extensive JSONPath extensions for JSON
+                Automatic creation of deep JSON paths.
               </li>
             </ul>
           </div>
         </div>
         <div class="text-center">
-          <a target="_blank" href="https://redis.io/docs/latest/develop/whats-new/8-10/" class="btn btn-primary btn-lg">Read more</a>
+          <a target="_blank" href="https://redis.io/docs/latest/develop/whats-new/" class="btn btn-primary btn-lg">Read more</a>
         </div>
       </div>
       <div class="logo-container">
