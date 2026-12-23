@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="vi">
+<!--timestamp=1798048652-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1473157258033791"
+          crossorigin="anonymous"></script>
+  
+  <title>
+    Redis 8.14 đã được phát hành chưa?
+  </title>
+  <link rel="icon" href="https://released.info/assets/img/technologies/redis/redis.ico" type="image/svg+xml">
+  <meta name="description" content="Redis 8.14 đã được phát hành chưa?">
+  <meta name="keywords" content="redis, release, date, when, nosql">
+  <meta name="robots" content="index, follow">
+
+  
+  <link rel="canonical" href="https://is.redis.released.info/vi/">
+  
+  <link rel="alternate" hreflang="en" href="https://is.redis.released.info/">
+  
+  <link rel="alternate" hreflang="es" href="https://is.redis.released.info/es/">
+  
+  <link rel="alternate" hreflang="pt" href="https://is.redis.released.info/pt/">
+  
+  <link rel="alternate" hreflang="de" href="https://is.redis.released.info/de/">
+  
+  <link rel="alternate" hreflang="fr" href="https://is.redis.released.info/fr/">
+  
+  <link rel="alternate" hreflang="it" href="https://is.redis.released.info/it/">
+  
+  <link rel="alternate" hreflang="pl" href="https://is.redis.released.info/pl/">
+  
+  <link rel="alternate" hreflang="nb" href="https://is.redis.released.info/no/">
+  
+  <link rel="alternate" hreflang="sv" href="https://is.redis.released.info/sv/">
+  
+  <link rel="alternate" hreflang="fi" href="https://is.redis.released.info/fi/">
+  
+  <link rel="alternate" hreflang="ru" href="https://is.redis.released.info/ru/">
+  
+  <link rel="alternate" hreflang="nl" href="https://is.redis.released.info/nl/">
+  
+  <link rel="alternate" hreflang="uk" href="https://is.redis.released.info/uk/">
+  
+  <link rel="alternate" hreflang="tr" href="https://is.redis.released.info/tr/">
+  
+  <link rel="alternate" hreflang="ja" href="https://is.redis.released.info/ja/">
+  
+  <link rel="alternate" hreflang="zh-Hans" href="https://is.redis.released.info/zh/">
+  
+  <link rel="alternate" hreflang="ko" href="https://is.redis.released.info/ko/">
+  
+  <link rel="alternate" hreflang="id" href="https://is.redis.released.info/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://is.redis.released.info/vi/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://is.redis.released.info/">
+  
+
+  <!-- facebook -->
+  <meta property="og:url" content="https://is.redis.released.info/vi/" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Redis 8.14 đã được phát hành chưa?" />
+  <meta property="og:description" content="Chưa có thông tin về việc phát hành Redis 8.14! Vẫn đang chờ! #released.info" />
+  <meta property="og:image" content="https://released.info/assets/img/technologies/redis/redis-logo.png" />
+
+  <!-- twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="ReleasedInfo" />
+  <meta name="twitter:title" content="Redis 8.14 đã được phát hành chưa?" />
+  <meta name="twitter:description" content="Chưa có thông tin về việc phát hành Redis 8.14! Vẫn đang chờ! #released.info" />
+  <meta name="twitter:image" content="https://released.info/assets/img/technologies/redis/redis-logo.png" />
+
+  <meta name="url" content="https://is.redis.released.info/vi/" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBTV53QWXQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WBTV53QWXQ');
+  </script>
+</head>
+
+<body>
+
+  <input id="released-days" type="hidden" value="-1" />
+
+  <details class="language-menu">
+    <summary aria-label="Ngôn ngữ: Tiếng Việt"><i class="bi bi-globe"></i> <span>Tiếng Việt</span></summary>
+    <div class="language-menu-items">
+      
+      <a href="/" lang="en" hreflang="en">English</a>
+      
+      <a href="/es/" lang="es" hreflang="es">Español</a>
+      
+      <a href="/pt/" lang="pt" hreflang="pt">Português</a>
+      
+      <a href="/de/" lang="de" hreflang="de">Deutsch</a>
+      
+      <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+      
+      <a href="/it/" lang="it" hreflang="it">Italiano</a>
+      
+      <a href="/pl/" lang="pl" hreflang="pl">Polski</a>
+      
+      <a href="/no/" lang="nb" hreflang="nb">Norsk</a>
+      
+      <a href="/sv/" lang="sv" hreflang="sv">Svenska</a>
+      
+      <a href="/fi/" lang="fi" hreflang="fi">Suomi</a>
+      
+      <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
+      
+      <a href="/nl/" lang="nl" hreflang="nl">Nederlands</a>
+      
+      <a href="/uk/" lang="uk" hreflang="uk">Українська</a>
+      
+      <a href="/tr/" lang="tr" hreflang="tr">Türkçe</a>
+      
+      <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+      
+      <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      
+      <a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+      
+      <a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      
+      <a href="/vi/" lang="vi" hreflang="vi"
+         aria-current="true">Tiếng Việt</a>
+      
+    </div>
+  </details>
+
+  <main role="main">
+    <a href="https://released.info/vi/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
+
+    <section class="released-info">
+      <div class="container-lg">
+        <ul class="social-links">
+          <li>
+            <a class="share-linkedin" target="_blank">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-facebook" target="_blank">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-twitter" target="_blank">
+              <i class="bi bi-twitter"></i>
+            </a>
+          </li>
+        </ul>
+        <h2>
+          Redis 8.14 đã được phát hành chưa?
+        </h2>
+        <div class="row">
+          <div class="col-lg-8">
+
+            <div id="logo">
+              <span role="img" aria-label="Logo Redis"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/redis-logo.png&#39;);">
+              </span>
+            </div>
+
+            <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
+
+            
+            
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            
+            <span>
+              <div class="white-box" id="no-information">Chưa có thông tin</div>
+            </span>
+
+            <!-- END -->
+
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <h3 id="highlightTextDescription1">
+              Hiện <span class="btn-primary">chưa có thông tin</span> về Redis 8.14
+            </h3>
+          </div>
+          <div class="col-lg-8">
+            <h4 id="highlightTextDescription2">
+              Redis 8.12 đã được phát hành vào ngày <span class="btn-primary">22/11/2026</span>
+            </h4>
+          </div>
+        </div>
+        <div class="text-center">
+          <a class="share-twitter" target="_blank">
+            <i class="bi bi-twitter"></i>
+            Chia sẻ lên Twitter
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container-lg">
+        <h2>
+          Khám phá Redis 8.12
+        </h2>
+        <div class="row mb-5">
+          <div class="col-md-5">
+
+            <ul>
+              <li>
+                Bổ sung Roaring bitmap nén.
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                Lệnh BITRANGEINTARRAY mới.
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                Đặt thời hạn cho từng phần tử của set bằng SEXPIRE và các lệnh liên quan.
+              </li>
+            </ul>
+
+          </div>
+          <div class="col-md-5">
+            <ul>
+              <li>
+                Bảo vệ khỏi việc bị loại bỏ (eviction) bằng BLESS.
+              </li>
+            </ul>
+            <ul>
+              <li>
+                Nén SQ8 cho các trường vector HNSW.
+              </li>
+            </ul>
+            <ul>
+              <li>
+                Tự động tạo các đường dẫn JSON sâu.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center">
+          <a target="_blank" href="https://redis.io/docs/latest/develop/whats-new/" class="btn btn-primary btn-lg">Đọc tiếp</a>
+        </div>
+      </div>
+      <div class="logo-container">
+        <span role="img" aria-label="Logo Redis"
+          style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/redis-logo2.png&#39;);">
+        </span>
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container-lg">
+        <h2>
+          Đọc tất cả về Redis
+        </h2>
+        <div class="row">
+
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Sách: Redis in Action"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-in-Action.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1617290858?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=274128f75f5797dfd8660d74856470ff&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis in Action
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Sách: Redis Deep Dive"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Deep-Dive.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/8194837766?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=f3abe737dcd2cf17dfe4453326dbc76b&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Deep Dive
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Sách: Redis Essentials"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Essentials.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1784392456?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=f7a9a96afd34eb594b8cb177420597db&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Essentials
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Sách: Redis Cookbook"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Cookbook.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1449305040?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=ce81ab444f9303364810dbdc82fb8e38&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Cookbook
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Sách: Redis Applied Design Patterns"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Applied-Design-Patterns.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1783286717?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=924c0e26b43a0014ca06b4a991dd5186&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Applied Design Patterns
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Sách: Mastering Redis"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Mastering-Redis.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1783988185?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=2db65d1e3e83262094a67b2ea4648eac&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Mastering Redis
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+
+        </div>
+
+        <div class="newsletter">
+          <div class="mail">
+    <h2>Bản tin</h2>
+    <!-- Begin Mailchimp Signup Form -->
+    <div id="mc_embed_signup">
+      <form
+        action="https://released.us6.list-manage.com/subscribe/post?u=0428faa28beab3ea9ff42ad78&amp;id=9cb5e584d5"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+        target="_blank" novalidate>
+        <div id="mc_embed_signup_scroll">
+          <label for="mce-EMAIL">Đừng bỏ lỡ thông tin phát hành, hãy đăng ký nhận bản tin (xin hứa không spam)</label>
+          <div id="input-container">
+            <input type="email" value="" name="EMAIL" class="email form-control" id="mce-EMAIL"
+              placeholder="Email của bạn" required>
+            <input type="submit" value="Đăng ký" name="subscribe" id="mc-embedded-subscribe" disabled
+              class="button btn btn-warning">
+          </div>
+          <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+          <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text"
+              name="b_0428faa28beab3ea9ff42ad78_9cb5e584d5" tabindex="-1" value=""></div>
+        </div>
+      </form>
+    </div>
+    <!--End mc_embed_signup-->
+  </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section" data-read-more="Đọc tiếp">
+      <div class="container-lg">
+        <div>
+  <h1>Phiên bản</h1>
+  Bạn có thể kiểm tra mình đang dùng phiên bản Redis nào bằng cách chạy lệnh <pre>INFO</pre> trong Redis CLI.
+  Lệnh này sẽ in ra danh sách thông tin về phiên bản Redis đang chạy, bao gồm cả số phiên bản.
+  <h1>Giới thiệu về Redis</h1>
+  Redis là phần mềm nguồn mở cho phép người dùng lưu trữ và duy trì một cơ sở dữ liệu lâu dài và bền vững.
+  Redis có lợi thế to lớn là hỗ trợ trình thông dịch Lua, nghĩa là có thể viết mã bằng rất nhiều ngôn ngữ
+  như Perl, Python, Java, C, C++, Ruby và nhiều ngôn ngữ khác. Redis chủ yếu do một lập trình viên duy nhất phát triển,
+  một điều thật đáng ngưỡng mộ.
+  Đó là Salvatore Sanfilippo, người được Redis Labs tài trợ và hỗ trợ hoàn toàn, và cũng từ đó mà có tên của
+  phần mềm cơ sở dữ liệu này.
+  Redis ra mắt vào khoảng tháng 8/2009, và từ đó đội ngũ đã mở rộng với những lập trình viên giỏi khác của
+  Redis Labs, như Pieter Noordhuis.<br />
+  <div id="hidden-about">
+    <br />
+    Redis hoạt động theo một cách rất riêng, giúp nó có thể ứng dụng trong nhiều ngành như game, dịch vụ tài chính,
+    phát trực tuyến nội dung cùng nhiều ứng dụng hữu ích khác, góp phần giúp Snapchat, Twitter và nhiều công ty công nghệ nổi
+    tiếng khác vận hành trơn tru.
+    Redis có những ứng dụng quan trọng trong mọi ngành cần truy xuất dữ liệu nhanh. Gần đây, phần mềm này ngày càng được
+    ứng dụng nhiều hơn cho học máy trong phát hiện gian lận. Gian lận trực tuyến diễn ra cực kỳ nhanh, và Redis là một trong
+    những công cụ đọc thông tin nhanh nhất trong toàn bộ thế giới cơ sở dữ liệu. Redis được dùng cùng các công nghệ khác để giúp
+    máy tính học và phát hiện gian lận cũng như những điểm bất thường với tốc độ và độ chính xác trước đây không thể có được.<br />
+    <br />
+    Redis có một số đặc điểm khiến nó phù hợp với tất cả các lĩnh vực trên. Trước hết, cần lưu ý rằng Redis lưu trữ
+    dữ liệu gần như hoàn toàn trong bộ nhớ chính của máy chủ, nghĩa là các yêu cầu dữ liệu không phải đi lại nhiều lần giữa
+    máy chủ và máy khách.
+    Kết quả là thời gian phản hồi nhanh đáng kinh ngạc và khả năng thực hiện hàng chục triệu
+    thao tác trong những khoảng thời gian rất ngắn.
+    Ngay cả những công nghệ tiên tiến và mới hơn như MongoDB hay Cassandra cũng không đạt được mức hiệu quả này, dù
+    chúng bù lại bằng những ưu điểm khác.
+    Tuy vậy, với người dùng cần tốc độ ghi và truy xuất dữ liệu tối đa, Redis là lựa chọn tốt nhất.<br />
+    <h3>Các bản phát hành</h3>
+    Bản phát hành đầu tiên của Redis ra mắt công chúng vào tháng 8/2009. Cũng khoảng thời gian này, nhiều phần mềm NoSQL
+    như MongoDB hay Cassandra đã ra đời, cho thấy công nghệ này đang bùng nổ và có những tính năng rất hữu dụng,
+    vẫn có thể phát triển nhanh chóng vì làn sóng NoSQL còn rất trẻ. Redis 8.10 được phát hành ngày 29/7/2026 và bản vá mới nhất, 8.10.2, ra mắt ngày 17/9/2026. Các bản phát hành của Redis được chia thành các nhánh ứng viên, gồm những bản ổn định
+    mang tính thử nghiệm và các bản ứng viên phát hành, sau khi được phê duyệt sẽ trở thành bản ổn định được sử dụng rộng rãi.
+  </div>
+</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <footer class="footer-dark">
+    <div class="container-lg">
+    <ul class="social-links">
+      <li>
+        <a href="https://www.facebook.com/Releasedinfo-102741385375480/" rel="nofollow noopener">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/ReleasedInfo" rel="nofollow noopener">
+          <i class="bi bi-twitter"></i>
+        </a>
+      </li>
+    </ul>
+    <ul>
+      <li class="highlight">
+        <a href="https://released.info/vi/index.html">
+          <i class="bi bi-clock"></i> released.info
+        </a>
+      </li>
+      <li>
+        <a href="https://blog.released.info/vi/">Blog</a>
+      </li>
+      <li>
+        <a href="https://released.info/vi/terms.html">Điều khoản sử dụng</a>
+      </li>
+      <li>
+        <a href="https://released.info/vi/mission.html">Sứ mệnh</a>
+      </li>
+      <li>
+        <a href="https://released.info/vi/privacy.html">Chính sách quyền riêng tư</a>
+      </li>
+      <li>
+        <a href="https://released.info/vi/faq.html">Câu hỏi thường gặp</a>
+      </li>
+      <li>
+        <a href="https://released.info/vi/contact.html">Liên hệ</a>
+      </li>
+    </ul>
+  </div>
+  </footer>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <script src="https://released.info/assets/js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="https://released.info/assets/js/vendor/jquery.confetti.js"></script>
+  <script src="https://released.info/assets/js/vendor/odometer.min.js"></script>
+  <script src="https://released.info/assets/js/shared.js"></script>
+  <script src="https://released.info/assets/js/technology.js"></script>
+</body>
+
+</html>

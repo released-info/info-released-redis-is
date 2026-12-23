@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ko">
+<!--timestamp=1798048652-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1473157258033791"
+          crossorigin="anonymous"></script>
+  
+  <title>
+    Redis 8.14, 출시되었나요?
+  </title>
+  <link rel="icon" href="https://released.info/assets/img/technologies/redis/redis.ico" type="image/svg+xml">
+  <meta name="description" content="Redis 8.14, 출시되었나요?">
+  <meta name="keywords" content="redis, release, date, when, nosql">
+  <meta name="robots" content="index, follow">
+
+  
+  <link rel="canonical" href="https://is.redis.released.info/ko/">
+  
+  <link rel="alternate" hreflang="en" href="https://is.redis.released.info/">
+  
+  <link rel="alternate" hreflang="es" href="https://is.redis.released.info/es/">
+  
+  <link rel="alternate" hreflang="pt" href="https://is.redis.released.info/pt/">
+  
+  <link rel="alternate" hreflang="de" href="https://is.redis.released.info/de/">
+  
+  <link rel="alternate" hreflang="fr" href="https://is.redis.released.info/fr/">
+  
+  <link rel="alternate" hreflang="it" href="https://is.redis.released.info/it/">
+  
+  <link rel="alternate" hreflang="pl" href="https://is.redis.released.info/pl/">
+  
+  <link rel="alternate" hreflang="nb" href="https://is.redis.released.info/no/">
+  
+  <link rel="alternate" hreflang="sv" href="https://is.redis.released.info/sv/">
+  
+  <link rel="alternate" hreflang="fi" href="https://is.redis.released.info/fi/">
+  
+  <link rel="alternate" hreflang="ru" href="https://is.redis.released.info/ru/">
+  
+  <link rel="alternate" hreflang="nl" href="https://is.redis.released.info/nl/">
+  
+  <link rel="alternate" hreflang="uk" href="https://is.redis.released.info/uk/">
+  
+  <link rel="alternate" hreflang="tr" href="https://is.redis.released.info/tr/">
+  
+  <link rel="alternate" hreflang="ja" href="https://is.redis.released.info/ja/">
+  
+  <link rel="alternate" hreflang="zh-Hans" href="https://is.redis.released.info/zh/">
+  
+  <link rel="alternate" hreflang="ko" href="https://is.redis.released.info/ko/">
+  
+  <link rel="alternate" hreflang="id" href="https://is.redis.released.info/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://is.redis.released.info/vi/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://is.redis.released.info/">
+  
+
+  <!-- facebook -->
+  <meta property="og:url" content="https://is.redis.released.info/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Redis 8.14, 출시되었나요?" />
+  <meta property="og:description" content="Redis 8.14 출시에 대한 정보가 없습니다! 아직 기다리는 중! #released.info" />
+  <meta property="og:image" content="https://released.info/assets/img/technologies/redis/redis-logo.png" />
+
+  <!-- twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="ReleasedInfo" />
+  <meta name="twitter:title" content="Redis 8.14, 출시되었나요?" />
+  <meta name="twitter:description" content="Redis 8.14 출시에 대한 정보가 없습니다! 아직 기다리는 중! #released.info" />
+  <meta name="twitter:image" content="https://released.info/assets/img/technologies/redis/redis-logo.png" />
+
+  <meta name="url" content="https://is.redis.released.info/ko/" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBTV53QWXQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WBTV53QWXQ');
+  </script>
+</head>
+
+<body>
+
+  <input id="released-days" type="hidden" value="-1" />
+
+  <details class="language-menu">
+    <summary aria-label="언어: 한국어"><i class="bi bi-globe"></i> <span>한국어</span></summary>
+    <div class="language-menu-items">
+      
+      <a href="/" lang="en" hreflang="en">English</a>
+      
+      <a href="/es/" lang="es" hreflang="es">Español</a>
+      
+      <a href="/pt/" lang="pt" hreflang="pt">Português</a>
+      
+      <a href="/de/" lang="de" hreflang="de">Deutsch</a>
+      
+      <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+      
+      <a href="/it/" lang="it" hreflang="it">Italiano</a>
+      
+      <a href="/pl/" lang="pl" hreflang="pl">Polski</a>
+      
+      <a href="/no/" lang="nb" hreflang="nb">Norsk</a>
+      
+      <a href="/sv/" lang="sv" hreflang="sv">Svenska</a>
+      
+      <a href="/fi/" lang="fi" hreflang="fi">Suomi</a>
+      
+      <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
+      
+      <a href="/nl/" lang="nl" hreflang="nl">Nederlands</a>
+      
+      <a href="/uk/" lang="uk" hreflang="uk">Українська</a>
+      
+      <a href="/tr/" lang="tr" hreflang="tr">Türkçe</a>
+      
+      <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+      
+      <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      
+      <a href="/ko/" lang="ko" hreflang="ko"
+         aria-current="true">한국어</a>
+      
+      <a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      
+      <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
+      
+    </div>
+  </details>
+
+  <main role="main">
+    <a href="https://released.info/ko/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
+
+    <section class="released-info">
+      <div class="container-lg">
+        <ul class="social-links">
+          <li>
+            <a class="share-linkedin" target="_blank">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-facebook" target="_blank">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-twitter" target="_blank">
+              <i class="bi bi-twitter"></i>
+            </a>
+          </li>
+        </ul>
+        <h2>
+          Redis 8.14, 출시되었나요?
+        </h2>
+        <div class="row">
+          <div class="col-lg-8">
+
+            <div id="logo">
+              <span role="img" aria-label="Redis 로고"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/redis-logo.png&#39;);">
+              </span>
+            </div>
+
+            <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
+
+            
+            
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            
+            <span>
+              <div class="white-box" id="no-information">정보 없음</div>
+            </span>
+
+            <!-- END -->
+
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <h3 id="highlightTextDescription1">
+              Redis 8.14 버전에 대한 <span class="btn-primary">정보가 없습니다</span>
+            </h3>
+          </div>
+          <div class="col-lg-8">
+            <h4 id="highlightTextDescription2">
+              Redis 8.12 버전은 <span class="btn-primary">2026년 11월 22일</span>에 출시되었습니다
+            </h4>
+          </div>
+        </div>
+        <div class="text-center">
+          <a class="share-twitter" target="_blank">
+            <i class="bi bi-twitter"></i>
+            트윗하기
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container-lg">
+        <h2>
+          Redis 8.12 살펴보기
+        </h2>
+        <div class="row mb-5">
+          <div class="col-md-5">
+
+            <ul>
+              <li>
+                압축된 Roaring 비트맵 추가
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                새로운 BITRANGEINTARRAY 명령
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                SEXPIRE 및 관련 명령을 통한 set 멤버별 만료 설정
+              </li>
+            </ul>
+
+          </div>
+          <div class="col-md-5">
+            <ul>
+              <li>
+                BLESS를 통한 제거(eviction) 방지
+              </li>
+            </ul>
+            <ul>
+              <li>
+                HNSW 벡터 필드의 SQ8 압축
+              </li>
+            </ul>
+            <ul>
+              <li>
+                깊은 JSON 경로 자동 생성
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center">
+          <a target="_blank" href="https://redis.io/docs/latest/develop/whats-new/" class="btn btn-primary btn-lg">더 읽기</a>
+        </div>
+      </div>
+      <div class="logo-container">
+        <span role="img" aria-label="Redis 로고"
+          style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/redis-logo2.png&#39;);">
+        </span>
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container-lg">
+        <h2>
+          Redis에 대해 더 읽어보기
+        </h2>
+        <div class="row">
+
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Redis in Action"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-in-Action.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1617290858?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=274128f75f5797dfd8660d74856470ff&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis in Action
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Redis Deep Dive"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Deep-Dive.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/8194837766?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=f3abe737dcd2cf17dfe4453326dbc76b&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Deep Dive
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Redis Essentials"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Essentials.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1784392456?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=f7a9a96afd34eb594b8cb177420597db&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Essentials
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Redis Cookbook"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Cookbook.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1449305040?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=ce81ab444f9303364810dbdc82fb8e38&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Cookbook
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Redis Applied Design Patterns"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Redis-Applied-Design-Patterns.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1783286717?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=924c0e26b43a0014ca06b4a991dd5186&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Redis Applied Design Patterns
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Mastering Redis"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/redis/book-Mastering-Redis.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1783988185?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=2db65d1e3e83262094a67b2ea4648eac&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Mastering Redis
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+
+        </div>
+
+        <div class="newsletter">
+          <div class="mail">
+    <h2>뉴스레터</h2>
+    <!-- Begin Mailchimp Signup Form -->
+    <div id="mc_embed_signup">
+      <form
+        action="https://released.us6.list-manage.com/subscribe/post?u=0428faa28beab3ea9ff42ad78&amp;id=9cb5e584d5"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+        target="_blank" novalidate>
+        <div id="mc_embed_signup_scroll">
+          <label for="mce-EMAIL">출시 소식을 놓치지 않도록 뉴스레터를 구독하세요 (스팸은 절대 보내지 않습니다)</label>
+          <div id="input-container">
+            <input type="email" value="" name="EMAIL" class="email form-control" id="mce-EMAIL"
+              placeholder="이메일 주소" required>
+            <input type="submit" value="구독하기" name="subscribe" id="mc-embedded-subscribe" disabled
+              class="button btn btn-warning">
+          </div>
+          <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+          <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text"
+              name="b_0428faa28beab3ea9ff42ad78_9cb5e584d5" tabindex="-1" value=""></div>
+        </div>
+      </form>
+    </div>
+    <!--End mc_embed_signup-->
+  </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section" data-read-more="더 읽기">
+      <div class="container-lg">
+        <div>
+  <h1>버전</h1>
+  사용 중인 Redis 버전은 다음 명령으로 확인할 수 있습니다: <pre>INFO</pre> Redis CLI에서 실행하세요.
+  그러면 버전 번호를 포함하여 현재 Redis 인스턴스에 대한 정보 목록이 출력됩니다.
+  <h1>Redis 소개</h1>
+  Redis는 사용자가 지속적이고 내구성 있는 데이터베이스를 저장하고 유지 관리할 수 있게 해 주는 오픈 소스 소프트웨어입니다.
+  Redis는 Lua 인터프리터를 지원한다는 엄청난 장점이 있으며, Perl, Python, Java, C, C++, Ruby 등 수많은 언어로 코드를 작성할 수
+  있습니다. Redis는 주로 한 명의 프로그래머가 개발했는데, 이는 감탄할 만한 일입니다.
+  그의 이름은 Salvatore Sanfilippo이며, 전적으로 Redis Labs의 후원과 지원을 받고 있습니다. 데이터베이스 소프트웨어의 이름도 여기서
+  비롯되었습니다.
+  Redis는 2009년 8월경에 출시되었으며, 이후 Pieter Noordhuis를 비롯한 Redis Labs의 다른 뛰어난 프로그래머들이 팀에
+  합류했습니다.<br />
+  <div id="hidden-about">
+    <br />
+    Redis는 매우 독특한 방식으로 동작하기 때문에 게임, 금융 서비스, 미디어 스트리밍 등 여러 산업에서 활용될 수 있으며, Snapchat,
+    Twitter를 비롯한 많은 유명 기술 기업이 원활하게 운영되도록 돕습니다.
+    Redis는 데이터를 빠르게 조회해야 하는 모든 산업에서 중요하게 활용됩니다. 최근에는 사기 탐지를 위한 머신러닝에서 이 소프트웨어의
+    활용이 늘어나고 있습니다. 온라인 사기는 매우 빠르게 일어나는데, Redis는 데이터베이스 분야 전체에서 정보를 가장 빠르게 읽는
+    소프트웨어 중 하나입니다. Redis는 다른 기술과 함께 사용되어, 컴퓨터가 이전에는 불가능했던 속도와 정확도로 사기와 이상 징후를
+    학습하고 탐지하도록 돕습니다.<br />
+    <br />
+    Redis에는 위의 모든 분야에 적합하게 만드는 몇 가지 특징이 있습니다. 먼저 Redis는 데이터를 거의 전부 서버의 주 메모리에 저장한다는
+    점을 고려해야 합니다. 따라서 데이터 요청이 서버와 클라이언트 사이를 계속 오갈 필요가 없습니다.
+    그 결과 놀라울 정도로 빠른 응답 시간을 달성하고, 매우 짧은 시간에 수천만 건의 작업을 수행할 수 있습니다.
+    MongoDB나 Cassandra처럼 발전된 최신 기술조차 이 정도의 효율성에는 미치지 못하지만, 다른 장점으로 이를 보완합니다.
+    그럼에도 데이터를 쓰고 조회하는 데 최고의 속도가 필요한 사용자에게는 Redis가 최선의 선택입니다.<br />
+    <h3>릴리스</h3>
+    Redis의 첫 번째 릴리스는 2009년 8월에 공개되었습니다. MongoDB나 Cassandra 같은 많은 NoSQL 소프트웨어가 출시된 것도 이
+    무렵입니다. 이는 이 기술이 호황을 누리고 있고 활용도가 매우 높은 기능을 갖추고 있으며, NoSQL의 흐름이 아직 초기인 만큼 앞으로도
+    빠르게 발전할 수 있음을 보여 줍니다. Redis 8.10은 2026년 7월 29일에 출시되었으며, 최신 패치인 8.10.2는 2026년 9월 17일에 출시되었습니다. Redis 릴리스는 여러 후보 브랜치로 나뉩니다. 실험적인
+    안정 릴리스와 릴리스 후보가 있으며, 릴리스 후보는 승인되면 널리 사용되는 안정 릴리스가 됩니다.
+  </div>
+</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <footer class="footer-dark">
+    <div class="container-lg">
+    <ul class="social-links">
+      <li>
+        <a href="https://www.facebook.com/Releasedinfo-102741385375480/" rel="nofollow noopener">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/ReleasedInfo" rel="nofollow noopener">
+          <i class="bi bi-twitter"></i>
+        </a>
+      </li>
+    </ul>
+    <ul>
+      <li class="highlight">
+        <a href="https://released.info/ko/index.html">
+          <i class="bi bi-clock"></i> released.info
+        </a>
+      </li>
+      <li>
+        <a href="https://blog.released.info/ko/">블로그</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/terms.html">이용 약관</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/mission.html">미션</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/privacy.html">개인정보 처리방침</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/faq.html">자주 묻는 질문</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/contact.html">문의하기</a>
+      </li>
+    </ul>
+  </div>
+  </footer>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <script src="https://released.info/assets/js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="https://released.info/assets/js/vendor/jquery.confetti.js"></script>
+  <script src="https://released.info/assets/js/vendor/odometer.min.js"></script>
+  <script src="https://released.info/assets/js/shared.js"></script>
+  <script src="https://released.info/assets/js/technology.js"></script>
+</body>
+
+</html>
